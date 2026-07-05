@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build)",
+      "Bash(npm run tauri dev)",
+      "Bash(npm run tauri build)",
+      "Bash(cd src-tauri && cargo check)",
+      "Bash(rg:*)",
+      "Bash(git diff:*)",
+      "Bash(git status:*)"
+    ],
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(git checkout --:*)"
+    ]
+  }
+}
